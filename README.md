@@ -1,7 +1,7 @@
 # Tugas_Pratikum8
 Nama: Kholifah Khairunisa
 
-NIM: 09011382530169 
+NIM: 09011382530153
 
 Mata Kuliah: Sistem Operasi Tugas Pratikum 8
 
